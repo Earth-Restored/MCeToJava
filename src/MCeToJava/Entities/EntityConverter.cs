@@ -305,7 +305,9 @@ internal static partial class EntityConverter
 	{
 		tag.Add(new StringTag("id", id));
 		tag.Add(new ListTag("Pos", TagType.Double, [new DoubleTag(null, pos.X), new DoubleTag(null, pos.Y), new DoubleTag(null, pos.Z)]));
-		tag.Add(new ListTag("Rotation", TagType.Float, [new FloatTag(null, rot.X), new FloatTag(null, rot.Y)]));
+
+		// MCE Rotation is (x = pitch, y = yaw), whereas Java NBT Rotation is [yaw, pitch]
+		tag.Add(new ListTag("Rotation", TagType.Float, [new FloatTag(null, rot.Y), new FloatTag(null, rot.X)]));
 
 		Guid uuid = Guid.NewGuid(); // big endian
 
