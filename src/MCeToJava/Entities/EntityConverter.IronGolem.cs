@@ -13,6 +13,6 @@ internal static partial class EntityConverter
 	{
 		[System.Diagnostics.CodeAnalysis.SuppressMessage("Style", "IDE0060:Remove unused parameter", Justification = "Must match a delegate signature.")]
 		public static void Convert(Entity entity, CompoundTag tag)
-			=> new ByteTag("PlayerCreated", false); // TODO?
+			=> tag.Add(new ByteTag("PlayerCreated", false)); // TODO?
 	}
 }

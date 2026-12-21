@@ -15,7 +15,7 @@ internal static partial class EntityConverter
 		public static readonly FrozenDictionary<string, EntityInfo> Info = new Dictionary<string, EntityInfo>
 		{
 			["minecraft:chicken"] = new(EntityCategories.CanBreed | EntityCategories.Mob, 4f, Chicken.Convert),
-			["minecraft:cow"] = new(EntityCategories.CanBreed | EntityCategories.Mob, 10f),
+			["minecraft:cow"] = new(EntityCategories.CanBreed | EntityCategories.Mob, 10f, Cow.Convert),
 			["minecraft:creeper"] = new(EntityCategories.Mob, 20f, Creeper.Convert),
 			["minecraft:iron_golem"] = new(EntityCategories.CanAngry | EntityCategories.Mob, 100f, IronGolem.Convert),
 			["minecraft:llama"] = new(EntityCategories.CanBreed | EntityCategories.Mob, 15f, Llama.Convert),
@@ -31,6 +31,7 @@ internal static partial class EntityConverter
 			["minecraft:snow_golem"] = new(EntityCategories.Mob, 4f, SnowGolem.Convert),
 			["minecraft:spider"] = new(EntityCategories.Mob, 16f, Spider.Convert),
 			["minecraft:squid"] = new(EntityCategories.Mob, 10f),
+			["minecraft:glow_squid"] = new(EntityCategories.Mob, 10f),
 			["minecraft:tropicalfish"] = new(EntityCategories.Mob, 6f, TropicalFish.Convert),
 			["minecraft:witch"] = new(EntityCategories.Mob | EntityCategories.RaidMob, 26f, Witch.Convert),
 			["minecraft:wolf"] = new(EntityCategories.CanAngry | EntityCategories.CanTame | EntityCategories.CanBreed | EntityCategories.Mob, 26f, Wolf.Convert),

@@ -11,10 +11,14 @@ internal static partial class EntityConverter
 {
 	private static class Wolf
 	{
-		[System.Diagnostics.CodeAnalysis.SuppressMessage("Style", "IDE0060:Remove unused parameter", Justification = "Must match a delegate signature.")]
 		public static void Convert(Entity entity, CompoundTag tag)
 		{
 			// only skeleton wolf exists in earth
+			if (entity.Name is "genoa:skeleton_wolf")
+			{
+				tag["Health"] = new FloatTag("Health", 10f);
+			}
+
 			tag.Add(new ByteTag("CollarColor", (byte)14));
 			tag.Add(new StringTag("variant", "minecraft:pale"));
 		}

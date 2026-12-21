@@ -39,6 +39,7 @@ internal static partial class EntityConverter
 		["genoa:umbra_cow"] = "minecraft:cow",
 		["genoa:wooly_cow"] = "minecraft:cow",
 		["genoa:rabbit"] = "minecraft:rabbit",
+		["genoa:desert_rabbit"] = "minecraft:rabbit",
 		["genoa:furnace_golem"] = "minecraft:iron_golem",
 		["genoa:jolly_llama"] = "minecraft:llama",
 		["genoa:dried_mud_pig"] = "minecraft:pig", // the page redirects to normal Muddy Pig, so I'm not sure if this is even real
@@ -69,11 +70,12 @@ internal static partial class EntityConverter
 		["genoa:tropical_slime"] = "minecraft:slime",
 		["genoa:melon_golem"] = "minecraft:snow_golem",
 		["genoa:bone_spider"] = "minecraft:spider",
-		["genoa:glow_squid"] = "minecraft:squid",
+		["genoa:glow_squid"] = "minecraft:glow_squid",
 		["genoa:viler_witch"] = "minecraft:witch",
 		["genoa:skeleton_wolf"] = "minecraft:wolf",
 		["genoa:bouldering_zombie"] = "minecraft:zombie",
 		["genoa:lobber_zombie"] = "minecraft:zombie",
+		["genoa:oobe_skeleton"] = "minecraft:skeleton",
 	}.ToFrozenDictionary();
 
 	// list of the custom mobs currently supported by fountain
@@ -81,6 +83,8 @@ internal static partial class EntityConverter
 	{
 		"genoa:amber_chicken",
 		"genoa:bronzed_chicken",
+		"genoa:cluck_shroom",
+		"genoa:fancy_chicken",
 		"genoa:gold_crested_chicken",
 		"genoa:midnight_chicken",
 		"genoa:skewbald_chicken",
@@ -91,12 +95,15 @@ internal static partial class EntityConverter
 		"genoa:cookie_cow",
 		"genoa:cream_cow",
 		"genoa:dairy_cow",
+		"genoa:moo_bloom",
+		"genoa:moolip",
 		"genoa:pinto_cow",
 		"genoa:sunset_cow",
 		"genoa:umbra_cow",
 		"genoa:wooly_cow",
 
 		"genoa:mottled_pig",
+		"genoa:mud_pig",
 		"genoa:pale_pig",
 		"genoa:piebald_pig",
 		"genoa:pink_footed_pig",
@@ -106,20 +113,34 @@ internal static partial class EntityConverter
 		"genoa:bold_striped_rabbit",
 		"genoa:freckled_rabbit",
 		"genoa:harelequin_rabbit",
+		"genoa:jumbo_rabbit",
 		"genoa:muddy_foot_rabbit",
 		"genoa:vested_rabbit",
 
 		"genoa:flecked_sheep",
+		"genoa:fuzzy_sheep",
+		"genoa:horned_sheep",
 		"genoa:inky_sheep",
 		"genoa:long_nosed_sheep",
 		"genoa:patched_sheep",
 		"genoa:rainbow_sheep",
 		"genoa:rocky_sheep",
 
+		"genoa:jolly_llama",
+
 		"genoa:genoa_slime",
 		"genoa:genoa_slime_half",
 		"genoa:genoa_slime_quarter",
 		"genoa:tropical_slime",
+
+		"genoa:furnace_golem",
+		"genoa:melon_golem",
+		"genoa:bone_spider",
+		"genoa:skeleton_wolf",
+		"genoa:bouldering_zombie",
+		"genoa:lobber_zombie",
+		"genoa:viler_witch",
+		"genoa:oobe_skeleton",
 	}.ToFrozenSet();
 
 	#region Tags
@@ -193,9 +214,31 @@ internal static partial class EntityConverter
 
 	public static CompoundTag? Convert(Entity entity, ConvertTarget target, ILogger logger)
 	{
-		if (entity.Name == "minecraft:persona_mob")
+		if (entity.Name is "minecraft:persona_mob")
 		{
-			return null; // map to villager?
+			if (target is not ConvertTarget.Vienna)
+			{
+				return null;
+			}
+
+			var personaTag = new CompoundTag(null);
+			WriteSharedTags(personaTag, "fountain:persona_mob", entity.Position, entity.Rotation);
+			WriteMobTags(personaTag, new EntityInfo(EntityCategories.Mob, 20f));
+			if (!string.IsNullOrEmpty(entity.SkinData))
+			{
+				if (entity.IsPersonaSkin)
+				{
+					personaTag.Add(new StringTag("PersonaAppearance", entity.SkinData));
+					personaTag.Add(new StringTag("PersonaSkinId", string.Empty));
+				}
+				else
+				{
+					personaTag.Add(new StringTag("PersonaSkinId", entity.SkinData));
+					personaTag.Add(new StringTag("PersonaAppearance", string.Empty));
+				}
+			}
+
+			return personaTag;
 		}
 
 		string javaName = EarthNameToJava.GetValueOrDefault(entity.Name) ?? entity.Name;
@@ -208,7 +251,20 @@ internal static partial class EntityConverter
 
 		CompoundTag tag = new CompoundTag(null);
 
-		WriteSharedTags(tag, target == ConvertTarget.Vienna && MappedEntities.Contains(entity.Name) ? entity.Name : javaName, entity.Position, entity.Rotation);
+		string outputId = javaName;
+		if (target is ConvertTarget.Vienna)
+		{
+			if (entity.Name is "genoa:dried_mud_pig")
+			{
+				outputId = "genoa:mud_pig";
+			}
+			else if (MappedEntities.Contains(entity.Name))
+			{
+				outputId = entity.Name;
+			}
+		}
+
+		WriteSharedTags(tag, outputId, entity.Position, entity.Rotation);
 
 		if (EnumUtils.HasFlag(in info.Categories, EntityCategories.Mob))
 		{

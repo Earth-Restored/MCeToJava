@@ -153,5 +153,341 @@
         }
       }
     ]
+  },
+  {
+    "name": "fountain:buttercup",
+    "states": [
+      {
+        "name": "",
+        "bedrock": {
+          "name": "minecraft:buttercup"
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:pink_daisy",
+    "states": [
+      {
+        "name": "",
+        "bedrock": {
+          "name": "minecraft:flower_pink_daisy"
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:mud",
+    "states": [
+      {
+        "name": "[level=0]",
+        "bedrock": {
+          "name": "minecraft:mud",
+          "state": {
+            "liquid_depth": 0
+          }
+        }
+      },
+      {
+        "name": "[level=1]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 1
+          }
+        }
+      },
+      {
+        "name": "[level=2]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 2
+          }
+        }
+      },
+      {
+        "name": "[level=3]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 3
+          }
+        }
+      },
+      {
+        "name": "[level=4]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 4
+          }
+        }
+      },
+      {
+        "name": "[level=5]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 5
+          }
+        }
+      },
+      {
+        "name": "[level=6]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 6
+          }
+        }
+      },
+      {
+        "name": "[level=7]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 7
+          }
+        }
+      },
+      {
+        "name": "[level=8]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 8
+          }
+        }
+      },
+      {
+        "name": "[level=9]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 9
+          }
+        }
+      },
+      {
+        "name": "[level=10]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 10
+          }
+        }
+      },
+      {
+        "name": "[level=11]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 11
+          }
+        }
+      },
+      {
+        "name": "[level=12]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 12
+          }
+        }
+      },
+      {
+        "name": "[level=13]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 13
+          }
+        }
+      },
+      {
+        "name": "[level=14]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 14
+          }
+        }
+      },
+      {
+        "name": "[level=15]",
+        "bedrock": {
+          "name": "minecraft:flowing_mud",
+          "state": {
+            "liquid_depth": 15
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:rainbow_bed",
+    "states": [
+      {
+        "name": "[facing=north,occupied=true,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 2,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=north,occupied=true,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 2,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=north,occupied=false,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 2,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=north,occupied=false,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 2,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=south,occupied=true,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 0,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=south,occupied=true,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 0,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=south,occupied=false,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 0,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=south,occupied=false,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 0,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=west,occupied=true,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 1,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=west,occupied=true,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 1,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=west,occupied=false,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 1,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=west,occupied=false,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 1,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=east,occupied=true,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 3,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=east,occupied=true,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 3,
+            "head_piece_bit": 0
+          }
+        }
+      },
+      {
+        "name": "[facing=east,occupied=false,part=head]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 3,
+            "head_piece_bit": 1
+          }
+        }
+      },
+      {
+        "name": "[facing=east,occupied=false,part=foot]",
+        "bedrock": {
+          "name": "minecraft:rainbow_bed",
+          "state": {
+            "direction": 3,
+            "head_piece_bit": 0
+          }
+        }
+      }
+    ]
   }
 ]
