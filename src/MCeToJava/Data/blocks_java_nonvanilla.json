@@ -489,5 +489,251 @@
         }
       }
     ]
+  },
+  {
+    "name": "fountain:adventure_chest",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:adventure_chest_common",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_common",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_common",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_common",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_common",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:adventure_chest_uncommon",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_uncommon",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_uncommon",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_uncommon",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_uncommon",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:adventure_chest_rare",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_rare",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_rare",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_rare",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_rare",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:adventure_chest_epic",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_epic",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_epic",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_epic",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_epic",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
+  },
+  {
+    "name": "fountain:adventure_chest_legendary",
+    "states": [
+      {
+        "name": "[facing=north]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_legendary",
+          "state": {
+            "facing_direction": 2
+          }
+        }
+      },
+      {
+        "name": "[facing=south]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_legendary",
+          "state": {
+            "facing_direction": 3
+          }
+        }
+      },
+      {
+        "name": "[facing=west]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_legendary",
+          "state": {
+            "facing_direction": 4
+          }
+        }
+      },
+      {
+        "name": "[facing=east]",
+        "bedrock": {
+          "name": "minecraft:adventure_chest_legendary",
+          "state": {
+            "facing_direction": 5
+          }
+        }
+      }
+    ]
   }
 ]

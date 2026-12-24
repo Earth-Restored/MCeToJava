@@ -83,6 +83,11 @@ internal static class JavaBlocks
 					BedrockIdToBedrockMapping.TryAdd(bedrockMapping.Id, bedrockMapping);
 					int bracketIndex = name.IndexOf('[');
 					NameToDefaultNameAndState.TryAdd(bracketIndex == -1 ? name : name[..bracketIndex], name);
+					string? bedrockName = BedrockBlocks.GetName(bedrockMapping.Id);
+					if (!string.IsNullOrEmpty(bedrockName))
+					{
+						NameToDefaultNameAndState.TryAdd(bedrockName, name);
+					}
 				}
 				catch (BedrockMappingFailException exception)
 				{
